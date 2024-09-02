@@ -4,3 +4,4 @@
 - Query regarding purchase and sell of products.
 - Payment of bills.
 - Cancellation option.
+- TODO (vk): Add more functionalities
